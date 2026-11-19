@@ -1,1 +1,1 @@
-{"decel": 68, "latAccel": 135, "brakeLead": 0.3}
+{"decel": 95, "latAccel": 135, "brakeLead": 0.3, "aero": 3.5, "scale": 1.14, "guardSlackAdd": 8}
